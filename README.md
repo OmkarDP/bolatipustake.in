@@ -84,8 +84,7 @@ The website is available in both **मराठी (Marathi)** and **English** �
 
 ### 📐 Interactive Sitemap
 - Visual sitemap section with clickable cards scrolling to sections
-- Technical tab showing architecture details
-- System specs panel listing framework, styling, animations, and icon library
+- Policies and terms section
 
 ### 📬 Contact Form with Webhook
 - Live contact form submitting to a Zapier/n8n webhook (`automation.mysamvedana.org`)
@@ -232,9 +231,8 @@ Contact form and information section:
 - Loading, success, and error states
 
 ### `Sitemap.jsx`
-Interactive website structure viewer with two tabs:
-- **Visual Sitemap tab** — 9 section cards (click to scroll to section) + policies section
-- **Technical tab** — 4 architecture feature cards + tech stack specs panel (React 19, Vite 8, TailwindCSS, Framer Motion, Lucide React)
+Interactive website structure viewer:
+- **Visual Sitemap** — 9 section cards (click to scroll to section) + policies section
 
 ### `Footer.jsx`
 Bottom footer with brand, navigation, and legal:

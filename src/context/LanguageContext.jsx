@@ -227,12 +227,10 @@ export const translations = {
     sitemap: {
       tag: 'संरचना आणि मार्गदर्शिका',
       title: 'वेबसाईट साईटमॅप आणि रचना',
-      subtitle: 'आमच्या डिजिटल व्यासपीठाची संपूर्ण रचना आणि तांत्रिक वैशिष्ट्ये एकाच ठिकाणी पहा.',
+      subtitle: 'आमच्या डिजिटल व्यासपीठाची संपूर्ण रचना एकाच ठिकाणी पहा.',
       tabVisual: 'रचनात्मक साईटमॅप',
-      tabTech: 'तांत्रिक माहिती',
       visitLink: 'भेट द्या',
       policyTitle: 'उपयुक्त धोरणे व लिंक्स',
-      techSpecsTitle: 'विकास रचना वैशिष्ट्ये (System Specs)',
       sections: {
         home: { name: 'मुख्यपृष्ठ (Home)', desc: 'परिचय आणि मुख्य चॅनेल लिंक्स', details: 'बोलती पुस्तके चळवळीचा परिचय, प्रमुख ऑडिओबुक चॅनेलच्या लिंक्स आणि मुखपृष्ठ.' },
         about: { name: 'आमच्याविषयी (About Us)', desc: 'चळवळीची कहाणी आणि संस्थापक', details: 'लॉकडाऊनमधील सुरुवात, दशरथ पाटील (अभिवाचक व संस्थापक) यांचा परिचय आणि श्रोत्यांचे अनुभव.' },
@@ -247,12 +245,6 @@ export const translations = {
       policies: [
         { name: 'गोपनीयता धोरण (Privacy Policy)', desc: 'वापरकर्त्यांच्या डेटाचे संरक्षण व गोपनीयता नियम.' },
         { name: 'नियम आणि शर्ती (Terms & Conditions)', desc: 'वेबसाईट आणि चॅनेल वापरण्याचे मार्गदर्शक नियम.' }
-      ],
-      techFeatures: [
-        { title: 'सिंगल-पेज आर्किटेक्चर (SPA)', desc: 'रिएक्ट आणि लाईटवेट राउटिंगचा वापर करून अखंडित व जलद अनुभव.' },
-        { title: 'पूर्णपणे रिस्पॉन्सिव्ह डिझाइन', desc: 'मोबाईल, टॅब्लेट आणि कॉम्प्युटर अशा सर्व आकारांच्या स्क्रीनवर उत्कृष्ट सादरीकरण.' },
-        { title: 'अँक्सेसिबिलिटी आणि सुलभता', desc: 'दृष्टिहीन आणि ज्येष्ठ श्रोत्यांच्या सुलभतेसाठी सुवाच्य फॉन्ट आणि सोपी नेव्हिगेशन रचना.' },
-        { title: 'वेगवान परफॉर्मन्स (Vite)', desc: 'Vite द्वारे ऑप्टिमाइझ केलेले कोड बंडल आणि जलद लोडिंग गती.' }
       ]
     },
     // Footer Section
@@ -477,12 +469,10 @@ export const translations = {
     sitemap: {
       tag: 'Structure & Guide',
       title: 'Website Sitemap & Structure',
-      subtitle: 'Explore our digital platform structure and technical specifications in one place.',
+      subtitle: 'Explore our digital platform structure in one place.',
       tabVisual: 'Visual Sitemap',
-      tabTech: 'Technical Details',
       visitLink: 'Visit Section',
       policyTitle: 'Policies & Useful Links',
-      techSpecsTitle: 'System Specifications',
       sections: {
         home: { name: 'Home Page', desc: 'Introduction & Channel Links', details: 'Introduction to Bolati Pustake movement, primary channel links, and landing hero.' },
         about: { name: 'About Us', desc: 'Story & Founder Profile', details: 'Lockdown inception, Dasharath Patil (Narrator & Founder) bio, and listener testimonials.' },
@@ -497,12 +487,6 @@ export const translations = {
       policies: [
         { name: 'Privacy Policy', desc: 'User data protection policies and guidelines.' },
         { name: 'Terms & Conditions', desc: 'Terms of service for website and media usage.' }
-      ],
-      techFeatures: [
-        { title: 'Single-Page Architecture (SPA)', desc: 'Smooth, fast navigation powered by React & lightweight routing.' },
-        { title: 'Fully Responsive Design', desc: 'Optimized layout for mobile, tablet, and desktop viewports.' },
-        { title: 'Accessibility & Ease of Use', desc: 'Legible typography and accessible navigation for visually impaired and senior listeners.' },
-        { title: 'Blazing Fast Performance (Vite)', desc: 'Optimized code bundling and rapid page loading speed.' }
       ]
     },
     // FAQ Section
